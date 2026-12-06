@@ -21,8 +21,7 @@ This is **not** a crippled trial or a stripped-down teaser. It is a **complete, 
   No signup. No installation. Open it in your browser, test a live deal immediately, and export a clean one-page PDF deal summary.
 - **📥 [Download the Full Excel Feasibility Template — Free / Pay What You Want ($0+)](https://theseusworkshop.com/l/mmabu?utm_source=github&utm_medium=GitHub%20README)**  
   Get the complete offline `.xlsx` workbook on **Theseus Workshop** to save deal histories, lock in your local tax/fee rates, and screen unlimited sites. *Download it completely free ($0) with future updates included—or pay whatever you feel it is worth to support practical, no-nonsense tools for small teams.*
-- **👀 [Inspect the Spreadsheet Layout on Google Sheets](https://docs.google.com/spreadsheets/d/19ja2GGLkdWgr0GFHNY9KIhk5Qy8Q1Tp4/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**  
-  Preview every tab, input box, and calculation area before you download. *(Note: Google Sheets preview may show minor `#NAME?` compatibility warnings that do not occur in Microsoft Excel.)*
+- 💬 **Prefer a Free Google Sheets Copy?** If store checkout (`$0` / Pay What You Want) is not convenient, leave your **email address** and the **repository name (`real-estate-development-feasibility-excel`)** in [GitHub Discussions — Questions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) — we will send you a free Google Sheets download link within 24 hours. *(After receiving it, download as `.xlsx` and run final calculations in Microsoft Excel for full dynamic-array formula support.)*
 
 ---
 
