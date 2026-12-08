@@ -1,133 +1,153 @@
-# Real Estate Development Deal Screening Tool: Free Feasibility & Financial Modeling Excel Template
+# Real Estate Development Deal Screening Tool: Feasibility & Financial Modeling Excel Template
 
 <img width="1163" height="790" alt="Real Estate Development Feasibility Excel Template Dashboard Preview" src="https://github.com/user-attachments/assets/f10a4379-a8ca-45eb-a2e5-28fc56175a5c" />
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
-![Price](https://img.shields.io/badge/Excel%20Template-Free%20%2F%20Pay%20What%20You%20Want-brightgreen.svg)
+![Offer](https://img.shields.io/badge/Excel%20Workbook-Free%20%2F%20Pay%20What%20You%20Want%20($0%2B)-brightgreen.svg)
+![Trial](https://img.shields.io/badge/Browser%20Experience-Interactive%20Trial-informational.svg)
 ![Status](https://img.shields.io/badge/Updates-Actively%20Maintained-blue.svg)
-![Platform](https://img.shields.io/badge/Platform-Browser%20%2B%20Excel-informational.svg)
 ![Macros](https://img.shields.io/badge/VBA%20%2F%20Macros-None%20Required-success.svg)
 
-> **Make pro-grade property decisions in 5 minutes—without paying for bloated software or spending weeks building spreadsheets from scratch.**  
-> **Real Estate Development Deal Screening Tool** is a **100% complete, ready-to-use Excel feasibility template and free web calculator** built for **residential land subdivisions** and **multi-unit townhouse projects**. Plug in your site numbers, market comps, and build estimates to calculate **Residual Land Value**, **Gross Realization Value (GRV)**, total project costs, and **Profit on Cost (POC)**—and get a clear **`PASS` or `FAIL` verdict** you can actually stand behind.
+**Real Estate Development Deal Screening Tool** is an Excel feasibility template and financial screening workbook built for **residential land subdivisions** and **multi-unit townhouse projects**. Designed for independent property developers, small builders, land brokers, and JV investors, it structures site inputs, comparable land and retail sales, full acquisition/development cost stacks, and finance allowances to calculate **Residual Land Value**, **Gross Realization Value (GRV)**, **Net Realization**, **Total Project Cost**, and **Profit on Cost (POC)**—delivering a clear **`PASS`**, **`FAIL`**, or **`PENDING INPUT`** screening verdict before you commit capital to formal studies.
+
+- **Try the workflow:** [Open the interactive browser trial experience](https://hyvoid.github.io/real-estate-development-feasibility-excel/) — Walk through a representative deal-screening flow in your browser and export a one-page PDF deal summary. This browser trial demonstrates the screening process; it does not replace the full offline Excel workbook or persistent multi-site setup.
+- **Use the Excel workbook:** [Get the Full Excel Feasibility Workbook — Free / Pay What You Want ($0+)](https://theseusworkshop.com/l/mmabu?utm_source=github&utm_medium=GitHub%20README) — Download the complete `.xlsx` workbook on **Theseus Workshop** to run local offline screenings, lock in reusable baseline tax and fee rates, save permanent deal histories, and evaluate unlimited residential subdivision or townhouse sites.
+- **Alternative delivery channel (Google Sheets copy):** If store checkout (`$0+` / Pay What You Want) is not convenient, leave your **email address** and the **repository name (`real-estate-development-feasibility-excel`)** in [GitHub Discussions — Questions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions), and we will send you a Google Sheets download link within 24 hours. *(Download as `.xlsx` and run final calculations in Microsoft Excel for full dynamic-array formula support.)*
 
 ---
 
-### Grab the Full Toolkit — Free / Pay What You Want ($0+)
+## Browser Trial Experience vs. Full Excel Workbook at a Glance
 
-This is **not** a crippled trial or a stripped-down teaser. It is a **complete, actively updated Excel workflow** designed to let you test a real deal today, feel in total control of your numbers, and see firsthand how simple business analysis can be:
+This product is offered as one complete Excel feasibility workbook (available on a **Free / Pay What You Want `$0+`** basis, with a Google Sheets copy available on request as an alternative delivery channel) paired with a browser-based interactive trial experience on GitHub Pages. Both share the same core 4-step underwriting logic, while the Excel workbook serves as the full local analysis environment for reusable baseline settings, multi-deal record keeping, and protected formula auditing.
 
-- **🌐 [Launch the Free Browser Deal Screening Calculator](https://hyvoid.github.io/real-estate-development-feasibility-excel/)**  
-  No signup. No installation. Open it in your browser, test a live deal immediately, and export a clean one-page PDF deal summary.
-- **📥 [Download the Full Excel Feasibility Template — Free / Pay What You Want ($0+)](https://theseusworkshop.com/l/mmabu?utm_source=github&utm_medium=GitHub%20README)**  
-  Get the complete offline `.xlsx` workbook on **Theseus Workshop** to save deal histories, lock in your local tax/fee rates, and screen unlimited sites. *Download it completely free ($0) with future updates included—or pay whatever you feel it is worth to support practical, no-nonsense tools for small teams.*
-- 💬 **Prefer a Free Google Sheets Copy?** If store checkout (`$0` / Pay What You Want) is not convenient, leave your **email address** and the **repository name (`real-estate-development-feasibility-excel`)** in [GitHub Discussions — Questions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) — we will send you a free Google Sheets download link within 24 hours. *(After receiving it, download as `.xlsx` and run final calculations in Microsoft Excel for full dynamic-array formula support.)*
-
----
-
-## Why Give Away a Full, Actively Updated Tool for Free?
-
-Most small businesses and independent operators face the same frustrating choice: either wrestle with messy DIY spreadsheets, or pay hundreds of dollars a month for enterprise software packed with complex features you will never touch.
-
-At **Theseus Workshop**, we take a different approach: **we turn senior-level industry frameworks into simple, plug-and-play Excel tools that anyone can use right away.**
-
-We offer this full deal screening workbook as a **Free / Pay-What-You-Want ($0+)** product—and continue to maintain and improve it—for one simple reason: **trust is earned by helping you solve a real problem first.** Try it on your next site, experience the confidence of having clear numbers in front of you, and when you need practical, budget-friendly tools for other parts of your business (construction, cash flow, supply chain, lean operations, or compliance), you will know exactly where to find them.
+| Capability / Component | Browser Trial Experience (GitHub Pages) | Full Excel Workbook (`.xlsx`) |
+|---|:---:|:---:|
+| **Best For** | Exploring the screening workflow quickly and testing sample deal numbers | Running ongoing, repeatable feasibility checks across real acquisition sites |
+| **Privacy / Offline Use** | Runs in browser; review current privacy/data-handling terms before entering real deal data (use sample data for evaluation) | Runs locally on your device in Microsoft Excel; no third-party upload required |
+| **Save & Reuse Work** | Session-based trial; supports exporting a one-page PDF summary | Save unlimited local `.xlsx` deal files, archive histories, and compare sites side by side |
+| **Reusable Global Settings (`01_Global_Settings`)** | Basic session assumptions | Included — set currency, target POC hurdle, stamp duty, fees, contingency, and commission once for all deals |
+| **Subdivision & Townhouse Engines** | Representative deal-screening flow | Included — dedicated `02_Residential_Deal` and `03_Townhouse_Deal` worksheets |
+| **Comparable Sales Benchmarking** | Representative comp inputs | Included — up to 10 land comps and 10 retail sales comps with dynamic `FILTER` averaging |
+| **Cost Stack & Contingency Overrides** | Representative cost inputs | Included — full hard/soft/finance cost stack with project-level contingency override |
+| **Protected Formula Architecture** | Web interface | Included — soft-blue unlocked inputs, locked native formulas, zero VBA/macros |
+| **Access / Commercial Offer** | Free browser trial (no signup) | Free / Pay What You Want (`$0+`) via Theseus Workshop (or Google Sheets copy on request) |
 
 ---
 
-## Professional Clarity, Without the Complexity
+## What It Helps You Track
 
-You do not need a finance degree or an expensive software subscription to evaluate a residential development site like a seasoned pro. This template walks you through the exact 4-step underwriting logic experienced developers rely on—on one clean screen:
+Early-stage property deals require connecting land pricing, exit values, build density, and full cost stacks into one consistent return test. This workbook tracks the core commercial variables behind residential development feasibility:
 
-**1. Benchmark Land Value (Comps) -> 2. Estimate Exit Sales Value (GRV) -> 3. Stack Every Hard, Soft & Finance Cost -> 4. Get an Instant `PASS` / `FAIL` Verdict**
-
-It is intentionally streamlined so you get **instant, actionable answers**. The goal is simple: **spot profitable deals fast, negotiate with confidence, and walk away from money-losers *before* you spend thousands on architects, surveys, zoning consultants, or legal fees.**
-
----
-
-## What You Can Accomplish in 5 Minutes
-
-Designed to give you fast, rock-solid answers to the questions that actually make or break a project:
-
-- **Screen residential land subdivisions** to see immediately whether the profit margin justifies your capital, risk, and holding time.
-- **Evaluate multi-unit townhouse projects** with automatic per-door land cost, average Gross Floor Area (GFA) per unit, and construction cost per SQM/SQFT.
-- **Know your exact Maximum Allowable Offer (MAO)**—adjust one cell to find the exact land price that turns a risky deal into a profitable one before you talk to the seller.
-- **Catch hidden costs before they eat your margin**, including stamp duty, council/municipal contributions, professional fees, construction contingencies, selling commissions, and finance allowances.
-- **Walk into meetings prepared** with a clean, one-page investment screening memo you can confidently share with lenders, brokers, mentors, or Joint Venture (JV) partners.
+| User Question / Problem | What the Tool Handles | Result or Decision Supported |
+|---|---|---|
+| **Am I overpaying for the land?** | Logs up to 10 comparable land sales and dynamically averages market price per SQM/SQFT (ignoring blank rows). | Market-backed **Residual Land Value** benchmark to compare against the asking or agreed price. |
+| **What is true net sales revenue after selling leakage?** | Aggregates up to 10 comparable finished-property sales for **Gross Realization Value (GRV)**, then deducts agent commissions and per-unit marketing/legal fees. | True **Net Realization** available to cover acquisition, construction, and finance costs. |
+| **Are hidden soft costs and holding costs eroding the margin?** | Stacks purchase price, stamp duty, legal/due-diligence fees, hard construction cost, council/municipal contributions, professional fees, contingency (global or project override), and finance allowances. | Unified **Total Project Cost** before making any go/no-go commitment. |
+| **Does townhouse density work on a per-unit basis?** | Calculates unit yield efficiency across site area and target Gross Floor Area (GFA) on the dedicated townhouse tab. | Automatic **land cost per door**, **average GFA per unit**, and build cost per SQM/SQFT. |
+| **Does the return justify the capital and risk?** | Computes **Net Development Profit** and **Profit on Cost (POC)**, then tests achieved POC against your target investment hurdle (default `25.00%`). | Objective, color-coded **`PASS`** (green), **`FAIL`** (red), or **`PENDING INPUT`** verdict. |
+| **What is my Maximum Allowable Offer (MAO)?** | Links the purchase price input directly through acquisition costs, total cost, and final POC. | Adjust one cell to locate the exact land price that flips a `FAIL` deal to `PASS` before negotiating. |
 
 ---
 
-## 6 Costly Mistakes This Template Protects You From
+## Quick Start Workflow
 
-Early-stage property deals rarely fail because of one giant mistake—they fail because important numbers sit scattered across emails, texts, and broker PDFs until it is too late. Here is how this workbook replaces stressful guesswork with a repeatable system:
+The workbook uses a protected, formula-driven layout with zero macros. Type your assumptions only into the **soft-blue unlocked input cells**; all calculations and verdict indicators update automatically.
 
-| Common Deal-Killing Mistake | What Usually Happens | How This Feasibility Template Solves It |
-| :--- | :--- | :--- |
-| **Overpaying for land** | Trusting the seller's asking price or a verbal estimate from an agent. | Logs up to **10 comparable land sales** to calculate an objective, market-backed **Residual Land Value** benchmark. |
-| **Counting gross sales as profit** | Multiplying unit price by unit count and forgetting selling expenses. | Pulls up to **10 comparable retail sales** for **GRV**, then automatically strips out agent commissions and per-unit marketing/legal costs to reveal true **Net Realization**. |
-| **Missing hidden soft costs** | Budgeting only for land and build cost while overlooking taxes, fees, and buffers. | Consolidates **stamp duty, hard construction, council levies, architect/professional fees, contingency, and finance holding costs** into one unified view. |
-| **Misjudging townhouse density** | Looking at top-line revenue without checking per-unit efficiency. | Automatically breaks down **per-unit economics**, exposing land cost per door and average GFA per townhouse. |
-| **Making emotional "gut feel" deals** | Talking yourself into a thin margin because you like the neighborhood. | Benchmarks actual **Profit on Cost (POC)** against your locked hurdle rate (default `25.00%`) for an objective `PASS`, `FAIL`, or `PENDING INPUT` verdict. |
-| **Negotiating in the dark** | Throwing out a random lowball offer without knowing what actually works. | Change the purchase price cell to instantly see your **break-even / target acquisition price**, turning tense negotiations into calm, simple math. |
+1. **Configure Global Baseline Rules (`01_Global_Settings`)**
+   Set your currency display, target **Profit on Cost (POC)** hurdle (default `25.00%`), stamp duty rate, professional fee percentage, default construction contingency buffer, and sales agent commission rate. Set these assumptions once and reuse them across every site you screen.
+2. **Select Your Project Tab & Enter Site and Market Comps**
+   Open either `02_Residential_Deal` (subdivision / single-dwelling) or `03_Townhouse_Deal` (multi-unit townhouse). Enter site area, proposed unit yield, target Gross Floor Area (GFA), agreed or asking land price, up to **10 recent comparable land sales**, and up to **10 comparable finished-property sales**.
+3. **Enter Construction, Statutory & Finance Assumptions**
+   Input estimated construction rate per SQM/SQFT, acquisition legal/due-diligence allowance, council/municipal contributions per unit, per-unit marketing/legal costs, finance allowance, and an optional project-specific contingency override if the site carries higher build risk.
+4. **Read the Instant Verdict & Check Maximum Allowable Offer (MAO)**
+   Review **Total Project Cost**, **Net Realization**, **Net Development Profit**, **Achieved POC**, variance against your hurdle, and the automated **`PASS` / `FAIL`** verdict. If the site shows `FAIL`, adjust the purchase price input cell until the verdict flips to `PASS` to identify your maximum acquisition ceiling.
+5. **Save or Share the Deal Screening Output**
+   Save the `.xlsx` file locally to archive the deal and compare multiple sites side by side.
 
----
-
-## Ready Out of the Box: From Listing to Decision in 4 Simple Steps
-
-No formulas to write. No macros to enable. No steep learning curve. **Just type your numbers into the soft-blue cells—everything else updates automatically and is protected so you can never break the math.**
-
-### Step 1: Set Your Baseline Rules (Once)
-Open `01_Global_Settings` to set your currency, target **Profit on Cost (POC)** hurdle (default `25.00%`), stamp duty rate, professional fee percentage, construction contingency buffer, and agent commission rate. Set it once, reuse it on every deal.
-
-### Step 2: Plug In the Site & Market Comps
-Choose the **Residential Subdivision** or **Townhouse Development** tab and enter:
-- Site area, proposed unit yield, and target Gross Floor Area (GFA)
-- Asking or target purchase price + legal/due-diligence allowance
-- Up to **10 recent land comps** and **10 comparable finished-property sales**
-- Estimated construction rate per SQM/SQFT, council contributions, and finance allowance
-
-### Step 3: Read Your Instant `PASS` / `FAIL` Verdict
-The dashboard updates in real time to display **Total Project Cost**, **Net Development Profit**, **Achieved POC**, variance against your target hurdle, and a color-coded **`PASS`** (green) or **`FAIL`** (red) decision. If it shows `FAIL`, lower the purchase price cell until it flips to `PASS`—now you know your exact maximum offer.
-
-### Step 4: Save Your Deal or Export a One-Page Summary
-In the browser app, export a neat one-page PDF screening memo to share with partners or brokers. To save permanent deal records, compare multiple sites side by side, and avoid re-typing your baseline rates every time, **[download the Free / Pay-What-You-Want Excel workbook ($0+)](https://theseusworkshop.com/l/mmabu?utm_source=github&utm_medium=GitHub%20README)**.
+> **Browser Trial vs. Excel Workbook Scope:** Steps 2 through 4 can be explored with sample numbers in the [interactive browser trial experience](https://hyvoid.github.io/real-estate-development-feasibility-excel/), which also lets you export a one-page PDF screening summary. Persistent global rate settings (`01_Global_Settings`), side-by-side local deal files, both dedicated deal tabs, and full native Excel formula auditing require the `.xlsx` workbook.
 
 ---
 
-## Who This Tool Is Built For
+## The Business Logic & Methodology
 
-Built for hands-on operators and growing teams who want **big-company clarity on a small-business budget**—ready to use today with zero setup friction:
+### The Industry Logic Behind Early-Stage Deal Screening (and 3 Costly Blind Spots)
 
-- **First-Time & Independent Property Developers**: Screen off-market land and small townhouse sites with confidence before paying for formal architectural or feasibility studies.
-- **Small Builders & Renovators Stepping Up to Infill Development**: Protect your hard-earned margins from forgotten soft costs, council levies, and selling fees.
-- **Agents, Land Brokers & Acquisitions Staff**: Filter deals in minutes, back up land pricing with real comparable data, and hand buyers a clean, trustworthy deal memo.
-- **Joint Venture (JV) Partners & Everyday Real Estate Investors**: Run a fast, independent sanity check on any project pitched to you—no finance background required.
-- **Architects & Site Planners**: Pair early site-capacity sketches with quick commercial viability numbers right at the concept stage.
+> **Core underwriting principle:** In residential property development, land value is a residual—not an independent asking price. A site is only commercially viable once realistic net exit sales absorb every acquisition, construction, statutory, selling, and finance cost plus your required risk-adjusted profit margin.
 
-> **Honest Scope Note:** This tool is engineered specifically for **fast, disciplined early-stage deal screening**. Once a site earns a `PASS`, you should still follow up with detailed monthly cash-flow forecasting, formal quantity surveyor quotes, and full lender due diligence.
+Early-stage property evaluations frequently break down because key numbers sit scattered across listing emails, broker PDFs, and builder texts. Even experienced buyers commonly run into three structural blind spots:
+
+1. **The "Asking-Price Anchor" (Treating Seller Prices as Market Land Value)**
+   - **What happens in practice:** A buyer judges a plot as "well priced" by comparing the seller's asking price against nearby listings or an agent's verbal estimate.
+   - **Why it fails:** Asking prices reflect seller expectations, not cleared transaction value or site-yield economics.
+   - **The consequence:** Overpaying at acquisition locks in a thin or negative margin before design or construction even starts.
+   - **How this workbook addresses it:** Logs up to 10 completed comparable land sales and dynamically filters out empty rows to establish an objective price-per-SQM benchmark and **Model-Indicated Land Value**.
+
+2. **The "Gross-Revenue Illusion" (Confusing Headline GRV with Net Realization)**
+   - **What happens in practice:** A developer multiplies expected unit sale price by unit count and compares that headline figure directly against land plus build cost.
+   - **Why it fails:** Gross Realization Value (GRV) is not net cash available to the project—selling commissions, marketing budgets, and settlement legal fees leave the project at exit.
+   - **The consequence:** Profit looks several percentage points healthier on paper than what actually arrives at settlement.
+   - **How this workbook addresses it:** Calculates **GRV** from up to 10 comparable finished-property sales, then automatically strips out percentage-based agent commissions and per-unit marketing/legal costs to report true **Net Realization**.
+
+3. **The "Partial Cost Stack" (Calling a Deal Viable Before Soft Costs and Finance Are Included)**
+   - **What happens in practice:** Initial back-of-the-envelope checks sum only land price and raw build cost while treating stamp duty, council levies, architect/engineering fees, contingencies, and finance holding costs as rough afterthoughts.
+   - **Why it fails:** Soft costs, statutory contributions, contingencies, and interest allowances routinely add tens or hundreds of thousands to total capital exposure.
+   - **The consequence:** A project that looked profitable at first glance turns structurally underwater once real project costs materialize—often after thousands have already been spent on surveys, architects, or legal work.
+   - **How this workbook addresses it:** Consolidates acquisition costs, hard build costs, statutory levies, percentage-based professional fees, contingency buffers, and finance allowances into **Total Project Cost** before testing **Profit on Cost (POC)** against your locked hurdle rate.
+
+### Why Understanding Residual Feasibility Is Easy — But Applying It Yourself Breaks Down
+
+In theory, development screening is one simple equation: `Net Sales - Total Cost = Profit`. In practice, building and reusing an ad-hoc spreadsheet across multiple sites becomes fragile as interacting variables drift out of sync:
+
+| Interacting Factor | What Goes Wrong in a DIY Spreadsheet / Manual Process | How This Workbook Handles It |
+|---|---|---|
+| **Variable comparable counts & blank rows** | Fixed `AVERAGE` ranges break with `#DIV/0!` errors or get diluted by zeros when a site only has 3–5 valid comps instead of 10. | Uses dynamic `FILTER` with `ISNUMBER` and `>0` criteria so empty or incomplete comp rows are cleanly excluded from market averages. |
+| **Global baseline rates vs. site-specific risk** | Hardcoding tax, fee, or contingency percentages inside formulas causes inconsistent assumptions across deals—or forces manual edits in multiple cells. | Centralizes baseline rates in `01_Global_Settings` while allowing a single project-level contingency override cell that inherits the global rate when left blank. |
+| **Townhouse yield & GFA scaling** | Changing unit count or total GFA requires manually updating council levies, unit marketing fees, build cost, and per-door benchmarks. | Links `Proposed_Units_Yield` and `Target_GFA_SQM` across build costs, per-unit levies, selling expenses, average GFA per unit, and land cost per door automatically. |
+| **Gross-to-net exit deductions** | Commissions and per-unit settlement/marketing costs are often forgotten or calculated on the wrong base when unit pricing changes. | Automatically links comparable retail averages to GRV, deducts global commission rate and per-unit selling costs, and passes only **Net Realization** to the profit engine. |
+| **Blank templates & hurdle boundary errors** | Unfilled tabs show false `FAIL` warnings or `#DIV/0!` errors, while floating-point decimals (e.g., `24.99999%`) trigger misleading boundary verdicts. | Returns `PENDING INPUT` whenever total project cost is zero and applies `ROUND(...,4)` before evaluating achieved POC against the target hurdle. |
+| **Repeated screening & formula fragility** | Reusing an unprotected scratch spreadsheet across multiple negotiations leads to accidentally typing over formulas with hardcoded numbers. | Locks all calculation and presentation cells by default while keeping only soft-blue input cells editable—with zero VBA or macros. |
+
+### Everyday DIY Spreadsheets vs. This Workbook
+
+Manual spreadsheets can work well for one-off calculations, but they require constant maintenance and auditing when screening multiple sites under negotiation pressure. Here is how typical ad-hoc screening compares with this structured workbook:
+
+| Real-World Challenge | Common DIY / Ad-Hoc Approach | How This Workbook Handles It |
+|---|---|---|
+| **Evaluating a new listing quickly** | Rebuilding a rough tab from scratch or copying an old deal file and hoping no stale rates carry over. | Clean separation between global baseline settings (`01_Global_Settings`) and deal tabs (`02_Residential_Deal`, `03_Townhouse_Deal`) for repeatable 5-minute screening. |
+| **Testing Maximum Allowable Offer (MAO)** | Manually recalculating stamp duty, acquisition totals, and profit margins after each price revision. | Purchase price flows directly through stamp duty, acquisition total, project cost, POC, and the `PASS`/`FAIL` flag in real time. |
+| **Comparing subdivision vs. townhouse options** | Mixing unit-level metrics into single-lot templates or overlooking per-door land efficiency. | Dedicated tabs for residential subdivision and multi-unit townhouse economics, exposing per-door land cost and average GFA per unit automatically. |
+| **Sharing numbers with partners or brokers** | Sending messy scratchpads with unexplained formulas and inconsistent formatting. | Standardized input/output layout with color-coded `PASS`/`FAIL` indicators and a clean one-page screening structure (plus PDF summary export in the browser trial). |
+| **Auditing the math before committing** | Hunting through nested, inconsistent cell references to check whether soft costs or selling fees were included. | Transparent, one-directional native Excel calculation flow from raw inputs to decision layer, fully documented below. |
 
 ---
 
-## Why Practical Operators Stick With This Workflow
+## Who This Tool Is Built For & Supported Scenarios
 
-Most early-stage property evaluations break down not because the math is hard, but because the data is scattered: land price is in an email, comps are in a broker PDF, builder rates are in a text message, and finance costs are treated as a rough guess.
+### Intended Users
 
-That leads to an expensive trap: **chasing a "cheap" plot of land that actually loses money once build costs, selling fees, contingencies, and finance are stacked together**—or walking away from a slightly pricier site where higher unit yield easily supports the price.
+- **First-Time & Independent Property Developers:** Screen off-market land and small infill sites quickly before spending capital on architects, surveyors, or zoning consultants.
+- **Small Builders & Renovators Expanding into Development:** Protect construction and development margins from overlooked soft costs, statutory levies, and selling fees.
+- **Land Brokers, Real Estate Agents & Acquisitions Staff:** Back up land valuations with comparable evidence and prepare structured preliminary screening summaries for buyers.
+- **Joint Venture (JV) Partners & Private Investors:** Run an independent, disciplined sanity check on residential project pitches without complex enterprise software.
+- **Architects & Site Planners:** Pair early site-capacity sketches with quick commercial viability feedback at the concept stage.
 
-By putting every moving part into one clean, structured Excel file, this tool lets you **punch above your weight**: you get the decision rigor of a seasoned development underwriter in a familiar spreadsheet you can master in minutes.
+### Supported Scenarios vs. Scope Boundaries
+
+- **Supported scenarios:** Early-stage feasibility screening for **residential land subdivisions**, **single-dwelling infill projects**, and **small-to-mid multi-unit townhouse developments**; pre-offer MAO benchmarking; quick sensitivity checks on land price, unit yield, GFA, and build rates.
+- **Out of scope / follow-up required:** This workbook is engineered specifically for **fast, static early-stage deal screening**. It is **not** a monthly cash-flow model, tax-structuring tool, or institutional multi-stage commercial development suite. Once a site achieves a `PASS`, you should proceed to detailed monthly cash-flow forecasting, formal quantity surveyor (QS) quotes, statutory/planning verification, and full lender due diligence.
 
 ---
 
-## Technical Details & Formula Audit
+## Technical Details
 
-Want to verify the math, inspect the Excel formulas, or review a complete 4-unit townhouse worked example before downloading? Expand the technical breakdown below.
+Expand the reference block below to inspect the workbook architecture, one-directional data flow, a worked 4-unit townhouse example, exact native Excel formulas, validation rules, and compatibility notes.
 
 <details>
 <summary><strong>Click to expand: Workbook Architecture, Worked 4-Unit Example, Excel Formulas & Validation Rules</strong></summary>
 
 ### Workbook Architecture
 
-The Excel workbook is structured as four connected worksheets with zero VBA or macros:
+The Excel workbook consists of four connected worksheets built entirely with modern native Excel formulas (zero VBA / zero macros):
 
 | Sheet | Role | Primary Responsibility |
 | :--- | :--- | :--- |
@@ -136,26 +156,26 @@ The Excel workbook is structured as four connected worksheets with zero VBA or m
 | `02_Residential_Deal` | Decision Engine | Residential subdivision / single-dwelling development screening |
 | `03_Townhouse_Deal` | Decision Engine | Multi-unit townhouse development screening |
 
-The architecture follows a strict one-directional flow:
+The calculation architecture follows a strict one-directional flow:
 
 ```text
 RAW DEAL INPUTS
      |
      +-- Site / Yield / GFA
-     +-- Land Comparables
-     +-- Retail Comparables
+     +-- Land Comparables (up to 10)
+     +-- Retail Comparables (up to 10)
      +-- Acquisition Assumptions
-     +-- Development Cost Assumptions
+     +-- Development Cost & Finance Assumptions
      |
      v
 CALCULATION ENGINE
      |
-     +-- Comparable Market Averages
+     +-- Comparable Market Averages (Dynamic FILTER)
      +-- Land Acquisition Cost
-     +-- Gross Realisation
+     +-- Gross Realisation (GRV)
      +-- Selling Costs
      +-- Net Realisation
-     +-- Development Costs
+     +-- Development Costs (Hard, Statutory, Soft, Contingency)
      +-- Finance Allowance
      +-- Total Project Cost
      |
@@ -167,8 +187,6 @@ DECISION LAYER
      +-- Target POC Hurdle
      +-- PASS / FAIL / PENDING INPUT
 ```
-
-The system deliberately separates unlocked input cells from locked calculation and presentation cells so non-technical users cannot accidentally overwrite formulas while keeping every deal assumption easy to edit.
 
 ### Decision Framework
 
@@ -191,113 +209,9 @@ Finished-Property Comparable Evidence -> Gross Realisation -> Less Selling Costs
 Net Development Profit -> Profit on Cost (POC) vs. Investment Hurdle -> PASS / FAIL
 ```
 
-Land, revenue, and development costs are never evaluated in isolation—they converge into a single project-level return test.
-
-### Three Traps That Catch Even Experienced Property Acquirers
-
-#### Trap 1 — Treating the Asking Price as Land Value
-- **The mistake:** Judging a site as "cheap" compared to other asking prices rather than completed transactions.
-- **The fix:** Use actual comparable land sales to calculate a market price-per-SQM benchmark via dynamic filtering (ignoring blank rows so empty cells never dilute the average).
-
-<details>
-<summary>View land comparable formula logic</summary>
-
-```excel
-=IF(D14:D23="","",
-   IF(ISNUMBER(C14:C23/D14:D23),
-      ROUND(C14:C23/D14:D23,2),
-      ""
-   )
-)
-```
-
-```excel
-=IFERROR(
-   AVERAGE(
-      FILTER(
-         E14:E23,
-         (ISNUMBER(E14:E23))*(E14:E23>0)
-      )
-   ),
-   0
-)
-```
-
-```excel
-=ROUND(C5*E24,0)
-```
-
-</details>
-
-#### Trap 2 — Confusing Gross Sales Revenue With Net Realisation
-- **The mistake:** Treating headline gross sales as cash available to pay project costs.
-- **The fix:** Deduct agent commissions and per-unit marketing/legal expenses first to establish true **Net Realisation**.
-
-<details>
-<summary>View realisation formula logic</summary>
-
-```excel
-=ROUND(C6*D46,0)
-```
-
-```excel
-=ROUND(C50*'01_Global_Settings'!$C$9,0)
-```
-
-```excel
-=C51+(C6*C52)
-```
-
-```excel
-=C50-C53
-```
-
-```text
-Gross Realisation - Agent Commission - Unit Marketing/Legal Costs = Net Realisation
-```
-
-</details>
-
-#### Trap 3 — Calling a Deal a PASS Before the Cost Stack Is Complete
-- **The mistake:** Omitting professional fees, contingency, council contributions, or finance holding allowances from the initial feasibility check.
-- **The fix:** Aggregate land acquisition, full development costs, and finance exposure before testing POC against the hurdle rate (with `ROUND(...,4)` to eliminate floating-point boundary errors).
-
-<details>
-<summary>View project-level decision engine formulas</summary>
-
-```excel
-=C31+C65+C69
-```
-
-```excel
-=C54-C70
-```
-
-```excel
-=IF(C70>0,C71/C70,0)
-```
-
-```excel
-='01_Global_Settings'!$C$5
-```
-
-```excel
-=IF(
-   C70=0,
-   "PENDING INPUT",
-   IF(
-      ROUND(C72,4)>=ROUND(C73,4),
-      "PASS",
-      "FAIL"
-   )
-)
-```
-
-</details>
-
 ### Worked Example Scenario (4-Unit Townhouse Project)
 
-The following is an **illustrative screening example** demonstrating how the model exposes a structurally underwater deal before capital is committed:
+The following **illustrative example** demonstrates how the full cost stack exposes a structurally underwater deal even when the land price sits below the comparable market benchmark:
 
 | Input | Illustrative Value |
 | :--- | ---: |
@@ -316,7 +230,7 @@ The following is an **illustrative screening example** demonstrating how the mod
 | Finance allowance | $100,000 |
 | Sales commission | 2.20% |
 | Marketing / legal | $8,000/unit |
-| Target POC | 25.00% |
+| Target POC hurdle | 25.00% |
 
 **Automated Calculation Breakdown:**
 
@@ -336,15 +250,15 @@ Selling Costs     = ($2,600,000 * 2.2%) + (4 * $8,000)             = $89,200
 Net Realisation                                                    = $2,510,800
 
 Net Development Profit = $2,510,800 - $2,977,300                   = -$466,500
+Achieved POC           = -$466,500 / $2,977,300                    = -15.67%
 Deal Verdict                                                       = FAIL
 ```
 
-**Takeaway:** Even though the land price ($900,000) looks reasonable against the $920,000 comparable land benchmark ($1,150/sqm * 800 sqm), the complete cost stack proves the project is deeply underwater. Instead of guessing, the developer immediately knows which levers—land price, unit yield, build specification, or exit pricing—must move before spending another dollar.
+**Takeaway:** Although the `$900,000` land price appears favorable relative to the `$920,000` comparable land benchmark (`800 sqm * $1,150/sqm`), the full cost stack reveals a `-$466,500` projected loss. The developer immediately sees which levers—land price, unit yield, build specification, or exit pricing—must change before committing further costs.
 
-### Complete Formula Reference
+### Complete Excel Formula Reference
 
-<details>
-<summary>Planning and per-unit metrics</summary>
+#### Planning & Per-Unit Metrics
 
 **Average GFA per unit**
 ```excel
@@ -356,10 +270,7 @@ Deal Verdict                                                       = FAIL
 =IF(C6>0,ROUND(C31/C6,0),0)
 ```
 
-</details>
-
-<details>
-<summary>Land comparable engine</summary>
+#### Land Comparable Engine
 
 **Comparable land price per square metre**
 ```excel
@@ -389,10 +300,7 @@ Deal Verdict                                                       = FAIL
 =ROUND(C5*E24,0)
 ```
 
-</details>
-
-<details>
-<summary>Sales comparable and realisation engine</summary>
+#### Sales Comparable & Realisation Engine
 
 **Comparable sale price per square metre**
 ```excel
@@ -437,10 +345,7 @@ Deal Verdict                                                       = FAIL
 =C50-C53
 ```
 
-</details>
-
-<details>
-<summary>Development cost engine</summary>
+#### Development Cost Engine
 
 **Total build cost**
 ```excel
@@ -474,10 +379,7 @@ Deal Verdict                                                       = FAIL
 =SUM(C59,C61,C62,C64)
 ```
 
-</details>
-
-<details>
-<summary>Final decision engine</summary>
+#### Final Decision Engine
 
 **Total project cost**
 ```excel
@@ -489,7 +391,7 @@ Deal Verdict                                                       = FAIL
 =C54-C70
 ```
 
-**Profit on Cost**
+**Profit on Cost (POC)**
 ```excel
 =IF(C70>0,C71/C70,0)
 ```
@@ -512,8 +414,6 @@ Deal Verdict                                                       = FAIL
 )
 ```
 
-</details>
-
 ### Validation Rules & Error Protection
 
 | Field / Area | Rule | Error / Decision Behavior |
@@ -529,7 +429,7 @@ Deal Verdict                                                       = FAIL
 | POC comparison | Rounded to 4 decimals before comparison | Prevents floating-point boundary errors |
 | Workbook protection | Calculation cells locked by default | Prevents accidental formula deletion |
 
-### Visual Operating Rules & Compatibility
+### Visual Operating Rules, Compatibility & Trial Implementation Note
 
 | Visual State | Meaning | User Action |
 | :--- | :--- | :--- |
@@ -538,92 +438,63 @@ Deal Verdict                                                       = FAIL
 | Green | `PASS` | Deal clears your investment hurdle |
 | Red | `FAIL` | Deal falls below your investment hurdle |
 
-- **Supported Platforms:** Microsoft 365, Excel 2021 or later, and Google Sheets.
-- **Zero-Hardcoding & Zero-Macro Design:** Built entirely with modern native Excel formulas—safe to open anywhere without security warnings.
+- **Supported Excel Platforms:** Microsoft 365 and Excel 2021 or later (required for dynamic-array `FILTER` formulas). Google Sheets is supported as an alternative delivery copy; download as `.xlsx` and run final calculations in Microsoft Excel for full dynamic-array formula fidelity.
+- **Zero-Macro Design:** Built entirely with native Excel formulas—safe to open without macro security warnings.
+- **Browser Trial Note:** The GitHub Pages experience implements a streamlined browser-based walkthrough for rapid deal testing and one-page PDF summary export. It is intentionally scoped as an interactive trial rather than a replacement for the 4-sheet `.xlsx` workbook.
 
 </details>
 
 ---
 
-## About Theseus Workshop: Practical Tools Without the Enterprise Price Tag
+## Questions, Feedback & Ongoing Product Updates
 
-Small and mid-sized businesses face the same tough financial and operational decisions as big corporations—just without a dedicated finance team or a five-figure software budget.
+This product is maintained and improved through practical use and user feedback. If you use the tool, you can ask questions, suggest improvements, report technical issues, or follow product updates through the links below:
 
-**Theseus Workshop** builds **affordable, ready-to-use Excel decision toolkits** that turn expert-level industry know-how into simple workflows anyone can open and run today. No bloated SaaS subscriptions, no steep onboarding, and no paying for features you do not need—just **high-ROI tools that help you do big work on a practical budget** across:
+- **Questions & workflow fit (including Google Sheets copy requests):** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Report a reproducible bug or issue:** [Open the product issue form](https://github.com/HyVoid/real-estate-development-feasibility-excel/issues/new?template=bug-report.yml) *(include the affected tab/workflow, Excel or browser version, and steps to reproduce)*
+- **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
-- **Real Estate & Construction** — deal feasibility, property valuation, and job costing
-- **Cash Flow & Financial Control** — rolling liquidity forecasts, budgets, and 3-statement clarity
-- **Supply Chain, E-Commerce & Trade** — landed costs, multi-currency margins, and channel reconciliation
-- **Lean Production, Pricing & Cost Allocation** — manufacturing unit costs, tiered quotes, and shared overhead
-- **Operational & Compliance Decisions** — structured audit-ready tracking for everyday business governance
-
-Every toolkit is built around one simple goal: **put everything you need in one clear place so you can make your next decision fast—and feel genuinely confident about it.**
-
-> **Like how this free tool works?** That is the exact standard we put into our entire paid catalog. Browse the full **Theseus Workshop** toolbox below to see what else can save you hours this week.
+_Privacy & safe examples reminder: Do not publish property-owner details, seller/buyer identities, lender offers, contracts, settlement statements, unredacted accounting exports, or confidential site acquisition terms in public GitHub Issues or Discussions. Use synthetic numbers or redacted sample rows whenever possible. For the browser-based trial experience, do not enter confidential production deal data until you have independently reviewed its current privacy and data-handling information and confirmed that its use is appropriate; this README does not claim that browser data is processed only on your device or is never transmitted or retained._
 
 ---
 
-## Explore the Full Theseus Workshop Decision Toolbox
+## About Theseus Workshop
 
-### Real Estate, Property & Construction
-- **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — Does a multifamily acquisition still create equity after renovation and operating costs?
-- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — What is a property actually worth across multiple valuation methods, tax rules, and CapEx scenarios?
-- **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — What bridge or fix-and-flip loan structure works under different borrower and collateral assumptions?
-- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — Which contractor jobs and clients are actually profitable after real site costs?
-- **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software)** — Will a UK residential build hit target margin once trade rates, waste factors, and site logistics shift?
+**Practical industry frameworks, simplified into everyday Excel tools.**
 
-### Cash Flow, Budgeting & Financial Control
-- **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Why is cash always tight, and when will liquidity dip next?
-- **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — How do operating and financing choices flow through your P&L, Balance Sheet, and Cash Flow?
-- **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager)** — Where are personal and business finances getting mixed up?
-- **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — Can you afford this month's hiring and marketing without burning through runway?
-- **[startup-financial-model-excel](https://github.com/HyVoid/startup-financial-model-excel)** — Will growth run out of cash before customer cohorts pay back?
-- **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — What is each investor actually owed based on entry timing and current NAV?
-- **[family-loan-tracker-excel](https://github.com/HyVoid/family-loan-tracker-excel)** — What is truly owed today after years of informal transfers and accrued interest?
+Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
 
-### Supply Chain, E-Commerce & Marketplace Profitability
-- **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — Which orders actually make money after shipping, payment fees, and marketplace cuts?
-- **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — Which inventory and ad commitments will trigger a cash crunch in the next 12 weeks?
-- **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — Is each Shopify store genuinely profitable once SKU COGS, bank charges, and shared OPEX are reconciled?
-- **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — Which products and keywords actually drove this week's Amazon performance changes?
-- **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — What is true net SKU margin after real freight, duties, and retailer deductions?
+- **Get this tool:** [Theseus Workshop Product Page](https://theseusworkshop.com/l/mmabu?utm_source=github&utm_medium=GitHub%20README)
+- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
 
-### Lean Production, Pricing & Cost Allocation
-- **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — Which wholesale prices protect margin after freight, duties, payment terms, and FX?
-- **[food-manufacturing-cost-calculator-excel](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel)** — Which SKUs are profitable after factory labor, utilities, overhead, and ingredients?
-- **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — What should you quote at each quantity tier to stay competitive and profitable?
-- **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — Has enough real demand changed to justify a price adjustment?
-- **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — Are shared supplier invoices allocated fairly across entities and operating assets?
-- **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — How much building margin is real versus distorted by corporate cost allocation?
+### Companion Tools
 
-### Logistics, Cross-Border Trade & Operational Compliance
-- **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — Which cross-border trade flows remain profitable after currency shifts?
-- **[freight-forwarder-job-costing-excel](https://github.com/HyVoid/freight-forwarder-job-costing-excel)** — Which freight bookings actually turn a profit across mixed currencies, fees, and container costs?
-- **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — Which containers and clients are profitable across customs and fleet operations?
-- **[Flora-Pastry-Coffee-Shop-Operating-Control-System](https://github.com/HyVoid/Flora-Pastry-Coffee-Shop-Operating-Control-System)** — Is a cafe or bakery truly profitable after recipe costs, labor, and daily operating expenses?
-- **[travel-agency-accounting-excel-template](https://github.com/HyVoid/travel-agency-accounting-excel-template)** — Which tour bookings generate net profit and positive cash flow across currencies?
+Related toolkits that support adjacent stages of property evaluation, financing, construction costing, and cash-flow planning:
+
+- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — Estimate what a property is worth across multiple valuation methods, tax rules, and CapEx scenarios.
+- **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — Test whether a multifamily acquisition still creates equity after renovation and operating costs.
+- **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — Evaluate bridge or fix-and-flip loan sizing and pricing under different borrower and collateral assumptions.
+- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — Track which contractor jobs and clients remain profitable once actual site costs are recorded.
+- **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software)** — Model UK residential build margins as trade rates, waste factors, and site logistics shift.
+- **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Follow up a passing project screen with rolling liquidity tracking to spot upcoming cash shortfalls.
 
 ---
-
-## Questions, Feedback & Product Updates
-
-This repository supports **Real Estate Development Feasibility & Deal Screening Tool**. Use the channels below to keep technical bugs separate from usage questions and feature ideas:
-
-- **Report a reproducible technical issue:** [Open a bug report](https://github.com/HyVoid/real-estate-development-feasibility-excel/issues/new?template=bug-report.yml). Include the affected workflow, software environment, and steps to reproduce.
-- **Ask a usage question:** [Theseus Workshop community Q&A](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
-- **Suggest an improvement or discuss a use case:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
-- **Follow product announcements:** [Product Updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
-
-### Privacy & Safe Examples
-
-Do not publish customer, supplier, employee, property-owner, traveler, tenant, transaction, booking, payment, or other confidential business information in public GitHub Issues or Discussions. Do not attach unredacted accounting exports, bank statements, invoices, contracts, identity documents, credentials, or complete operational datasets.
-
-Use synthetic examples wherever possible. If a real-world example is necessary, remove direct and indirect identifiers and commercially sensitive values. Column names, fabricated sample rows, approximate row counts, exact error messages, and expected-versus-actual results are usually enough to reproduce a problem.
-
-For any free browser-based demo, do not upload production data until you have independently reviewed the demo's current privacy and data-handling information and confirmed that its use is appropriate. This README does not claim that browser data is processed only on your device or is never transmitted or retained.
 
 ## License
 
-This project is released under the **Apache License 2.0**.
+This repository and its documentation are released under the **Apache License 2.0** (see the repository [LICENSE](https://www.apache.org/licenses/LICENSE-2.0) terms). You may use, modify, distribute, and adapt the repository materials subject to the terms of the Apache License 2.0.
 
-You may use, modify, distribute, and adapt the project subject to the terms of the Apache License 2.0.
+---
+
+## Stay Connected with Theseus Workshop
+
+This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+
+If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+
+1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
+3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+
+Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your project planning clearer, smoother, and more rewarding.
