@@ -1,4 +1,6 @@
 # Real Estate Development Deal Screening Tool: Multi-Scheme Feasibility, Cash Flow & IRR Excel Template
+<img width="1920" height="849" alt="image" src="https://github.com/user-attachments/assets/b340b707-6f95-450f-b10f-05fbb77aae1e" />
+
  
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
 ![Version](https://img.shields.io/badge/Release-2.0.0-informational.svg)
