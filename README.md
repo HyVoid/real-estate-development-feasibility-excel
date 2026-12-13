@@ -15,7 +15,7 @@
 - **Use the Excel workbook:** [Get the Full Excel Feasibility Workbook — Free / Pay What You Want ($0+)](https://theseusworkshop.com/l/mmabu?utm_source=github&utm_medium=GitHub%20README) — download the complete `.xlsx` workbook on **Theseus Workshop** to run local offline screenings, compare schemes on the same site, model cash flow and IRR, and keep permanent deal files. Two editions are provided: a **Sample** edition with fictional demonstration data and a **Blank** edition ready for your own deal.
 - **Alternative delivery channel (Google Sheets copy):** If store checkout (`$0+` / Pay What You Want) is not convenient, leave your **email address** and the **repository name (`real-estate-development-feasibility-excel`)** in [GitHub Discussions — Questions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions), and we will send you a Google Sheets download link within 24 hours. *(The workbook is designed for Microsoft Excel. Download as `.xlsx` and run final calculations in Excel; protection, conditional formatting, data bars and the chart may not behave identically in Google Sheets.)*
  
-**Current release: 2.0.0** — see [RELEASE_NOTES.md](RELEASE_NOTES.md).
+**Current release: 2.0.0** — see [RELEASE_NOTES.md](https://github.com/HyVoid/real-estate-development-feasibility-excel/releases/tag/2.0.0).
  
 ---
  
