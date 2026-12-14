@@ -455,7 +455,7 @@ Related toolkits that support adjacent stages of property evaluation, financing,
 - **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — Test whether a multifamily acquisition still creates equity after renovation and operating costs.
 - **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — Evaluate bridge or fix-and-flip loan sizing and pricing under different borrower and collateral assumptions.
 - **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — Track which contractor jobs and clients remain profitable once actual site costs are recorded.
-- **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software)** — Model UK residential build margins as trade rates, waste factors, and site logistics shift.
+- **[UK-residential-construction-estimating](https://github.com/HyVoid/UK-residential-construction-estimating)** — Model UK residential build margins as trade rates, waste factors, and site logistics shift.
 - **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Follow up a passing project screen with rolling liquidity tracking to spot upcoming cash shortfalls.
  
 ---
