@@ -451,9 +451,9 @@ Theseus Workshop turns established business and operational logic into practical
  
 Related toolkits that support adjacent stages of property evaluation, financing, construction costing, and cash-flow planning:
  
-- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — Estimate what a property is worth across multiple valuation methods, tax rules, and CapEx scenarios.
+- **[Real-Estate-Valuation](https://github.com/HyVoid/Real-Estate-Valuation)** — Estimate what a property is worth across multiple valuation methods, tax rules, and CapEx scenarios.
 - **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — Test whether a multifamily acquisition still creates equity after renovation and operating costs.
-- **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — Evaluate bridge or fix-and-flip loan sizing and pricing under different borrower and collateral assumptions.
+- **[loan-sizer-excel](https://github.com/HyVoid/loan-sizer-excel)** — Evaluate bridge or fix-and-flip loan sizing and pricing under different borrower and collateral assumptions.
 - **[construction-Contractor-Estimating](https://github.com/HyVoid/construction-Contractor-Estimating)** — Track which contractor jobs and clients remain profitable once actual site costs are recorded.
 - **[UK-residential-construction-estimating](https://github.com/HyVoid/UK-residential-construction-estimating)** — Model UK residential build margins as trade rates, waste factors, and site logistics shift.
 - **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Follow up a passing project screen with rolling liquidity tracking to spot upcoming cash shortfalls.
