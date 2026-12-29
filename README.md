@@ -12,8 +12,8 @@
 **Real Estate Development Deal Screening Tool** is an Excel feasibility workbook that tests **different development products on the same site side by side**: detached sale, townhouse sale and hold-for-rent, all run through one shared cost structure. Designed for independent property developers, small builders, land brokers, and JV investors, it takes one set of site inputs and market comparables, then calculates for each of up to three schemes the **Gross Realisation**, **Net Realisation**, **Total Project Cost**, **Profit on Cost (POC)**, **pessimistic and optimistic cases**, **price cushion**, **land price ceiling**, and a **monthly cash-flow model** with **unlevered and equity IRR, equity multiple, peak equity and post-tax profit**. Each scheme receives a **`PASS`**, **`CAUTION`**, **`FAIL`**, or **`INCOMPLETE`** screening verdict before you commit capital to formal studies.
  
 - **Try the workflow:** [Open the interactive browser trial experience](https://hyvoid.github.io/real-estate-development-feasibility-excel/): walk through a representative deal-screening flow in your browser and export a one-page PDF deal summary. The browser trial demonstrates the core screening process; it does not replace the full offline Excel workbook.
-- **Use the Excel workbook:** [Get the Full Excel Feasibility Workbook — Free / Pay What You Want ($0+)](https://theseusworkshop.com/l/mmabu?utm_source=github&utm_medium=GitHub%20README) — download the complete `.xlsx` workbook on **Theseus Workshop** to run local offline screenings, compare schemes on the same site, model cash flow and IRR, and keep permanent deal files. Two editions are provided: a **Sample** edition with fictional demonstration data and a **Blank** edition ready for your own deal.
-- **Alternative delivery channel (Google Sheets copy):** If store checkout (`$0+` / Pay What You Want) is not convenient, leave your **email address** and the **repository name (`real-estate-development-feasibility-excel`)** in [GitHub Discussions — Questions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions), and we will send you a Google Sheets download link within 24 hours. *(The workbook is designed for Microsoft Excel. Download as `.xlsx` and run final calculations in Excel; protection, conditional formatting, data bars and the chart may not behave identically in Google Sheets.)*
+- **Use the Excel workbook:** [Get the Full Excel Feasibility Workbook — Free / Pay What You Want ($0+)](https://theseusworkshop.com/l/mmabu?utm_source=github&utm_medium=GitHub%20README). Download the complete `.xlsx` workbook on **Theseus Workshop** to run local offline screenings, compare schemes on the same site, model cash flow and IRR, and keep permanent deal files. Two editions are provided: a **Sample** edition with fictional demonstration data and a **Blank** edition ready for your own deal.
+- **Alternative delivery channel (Google Sheets copy):** Prefer a Google Sheets copy? Leave your **email address** and the **repository name (`real-estate-development-feasibility-excel`)** in [GitHub Discussions — Questions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions), and we will send you a Google Sheets download link within 24 hours. *(The workbook is designed for Microsoft Excel. Download as `.xlsx` and run final calculations in Excel; protection, conditional formatting, data bars and the chart may not behave identically in Google Sheets.)*
  
 **Current release: 2.0.0** — see [RELEASE_NOTES.md](https://github.com/HyVoid/real-estate-development-feasibility-excel/releases/tag/2.0.0).
  
@@ -439,14 +439,15 @@ _Privacy & safe examples reminder: Do not publish property-owner details, seller
 ---
  
 ## About Theseus Workshop
- 
-**Practical industry frameworks, simplified into everyday Excel tools.**
- 
-Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
- 
-- **Get this tool:** [Theseus Workshop Product Page](https://theseusworkshop.com/l/mmabu?utm_source=github&utm_medium=GitHub%20README)
-- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
- 
+
+**Practical Tools for Clearer Business Decisions.**
+
+Theseus Workshop turns recurring operational and industry logic into editable, unlocked Excel workbooks and operational guides. We build focused spreadsheet systems for teams and independent operators who need traceable calculations in familiar tools.
+
+- **Get this workbook (Free / Pay What You Want):** [View Real Estate Development Deal Screening Tool in the Workshop](https://theseusworkshop.com/l/mmabu?utm_source=github&utm_medium=GitHub%20README)
+- **Explore all nine domains on GitHub:** [Business Decision Toolbox](https://github.com/HyVoid/business-decision-toolbox)
+- **Publisher standards and background:** [About Theseus Workshop](https://github.com/HyVoid/HyVoid)
+
 ### Companion Tools
  
 Related toolkits that support adjacent stages of property evaluation, financing, construction costing, and cash-flow planning:
@@ -466,15 +467,19 @@ This repository and its documentation are released under the **Apache License 2.
  
 ---
  
-## Stay Connected with Theseus Workshop
- 
-This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use, without unnecessary software complexity.
- 
-If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
- 
-1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
-2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
-3. **Subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
- 
-Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your project planning clearer, smoother, and more rewarding.
- 
+## Keep Thinking with Theseus Workshop
+
+Every repository in Theseus Workshop documents the logic behind a recurring operational decision. Pick up where it helps most:
+
+1. **Put this method to work:** [View Real Estate Development Deal Screening Tool in the Workshop](https://theseusworkshop.com/l/mmabu?utm_source=github&utm_medium=GitHub%20README) to inspect workbook previews and download the unlocked, macro-free Excel workbook (Free / Pay What You Want).
+2. **Read the logic behind the numbers:** [Explore the Journal](https://blog.theseusworkshop.com/) for operational guides on calculation rules, assumptions, and decision trade-offs.
+3. **Look through other operational domains:** [Browse the Workshop](https://theseusworkshop.com/) to inspect editable workbooks and free starter sheets across nine domains. Buying is optional.
+4. **Follow for the long term:** [Subscribe by email](https://theseusworkshop.com/subscribe) or follow the [RSS feed](https://blog.theseusworkshop.com/feed.xml) for quiet notes on new operational guides, free starter sheets, and domain workbooks.
+
+---
+
+**Theseus Workshop**  
+*Stay Curious. Choose Thoughtfully. Deliver Reliably.*
+
+Build the judgment everyday work rarely teaches.  
+**Keep thinking with Theseus Workshop.**
